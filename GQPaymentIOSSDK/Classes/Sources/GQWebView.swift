@@ -12,9 +12,8 @@ import CashfreePGCoreSDK
 import CashfreePGUISDK
 import CashfreePG
 import Razorpay
-import Easebuzz
 
-class GQWebView: GQViewController, CFResponseDelegate, RazorpayPaymentCompletionProtocolWithData, PayWithEasebuzzCallback, WKUIDelegate, WKScriptMessageHandler, WKNavigationDelegate {
+class GQWebView: GQViewController, CFResponseDelegate, RazorpayPaymentCompletionProtocolWithData, WKUIDelegate, WKScriptMessageHandler, WKNavigationDelegate {
     
     let environment = Environment.shared
     var paymentSessionId: String?
@@ -106,12 +105,6 @@ class GQWebView: GQViewController, CFResponseDelegate, RazorpayPaymentCompletion
                                 DispatchQueue.main.async {
                                     self.openPG(paymentSessionId: paymentSessionId1, orderId: orderCode1)
                                 }
-                            }
-                        } else if name == "EASEBUZZ"{
-                            if let pgOptions = json["pgOptions"] as? [String: Any],
-                               let access_key = pgOptions["access_key"] as? String{
-                                
-                                initiatePaymentAction(access_key: access_key)
                             }
                         } else if name == "UNIPG",
                                   let pgOptions = json["pgOptions"] as? [String: Any],
@@ -352,47 +345,5 @@ class GQWebView: GQViewController, CFResponseDelegate, RazorpayPaymentCompletion
 //                UIApplication.shared.open(url)
 //            }
 //        }
-    }
-    
-    func initiatePaymentAction(access_key: String) {
-        var orderDetails = [
-            "access_key": access_key
-        ] as [String:String]
-//        if environment.env == "live", environment.env == "preprod" {
-//            orderDetails["pay_mode"] = "production"
-//        }else {
-//            orderDetails["pay_mode"] = "test"
-//        }
-        
-        orderDetails["pay_mode"] = "production"
-        let payment = Payment.init(customerData: orderDetails)
-        let paymentValid = payment.isValid().validity
-        if !paymentValid {
-        }else{
-            PayWithEasebuzz.setUp(pebCallback: self )
-            PayWithEasebuzz.invokePaymentOptionsView(paymentObj: payment, isFrom: self)
-        }
-    }
-    
-    func PEBCallback(data: [String : AnyObject]) {
-        let payment_response = data["payment_response"]
-//        if payment_response as? [String:Any] != nil {
-//            // payment_response is Json Response
-//        }else{
-//        }
-        // Handle result Key : It should be in string
-        let result = data["result"] as! String
-        
-        var paymentResponse: [String: Any] = [:]
-        
-        if result == "payment_successfull"{
-            paymentResponse["status"] = "SUCCESS"
-        }else {
-            paymentResponse["status"] = "FAILED"
-        }
-        paymentResponse["payment_response"] = payment_response
-        if let jsonString = customInstance.convertDictionaryToJson(dictionary: paymentResponse) {
-            webView.evaluateJavaScript("javascript:sendPGPaymentResponse(\(jsonString));")
-        }
     }
 }

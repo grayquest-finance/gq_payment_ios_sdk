@@ -5,7 +5,6 @@
 import CashfreePG
 import CashfreePGCoreSDK
 import CashfreePGUISDK
-import Easebuzz
 import Foundation
 @_exported import GQPaymentIOSSDK
 import Razorpay

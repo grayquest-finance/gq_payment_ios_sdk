@@ -9,14 +9,13 @@
 /* Begin PBXAggregateTarget section */
 		06BCAD08EA1813779A2F65128C08FDA7 /* GQPaymentIOSSDK */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = FB0BBAF2304DE4B6CC0ABE99B4D62845 /* Build configuration list for PBXAggregateTarget "GQPaymentIOSSDK" */;
+			buildConfigurationList = 9AED8B4A40C7AF07FA01F0B6DA7CCE72 /* Build configuration list for PBXAggregateTarget "GQPaymentIOSSDK" */;
 			buildPhases = (
-				6CB98940B72D02EE4199A1DA21642C7D /* [CP] Copy XCFrameworks */,
+				D0E92E86FC65598778842C299CA60648 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				A279561FA3F489852C7F4128A922DCC9 /* PBXTargetDependency */,
-				9C17FC83705F9000EFD22440157719C8 /* PBXTargetDependency */,
-				51C4C685EF65FDF2754799AC574E99AD /* PBXTargetDependency */,
+				4526C7A5751915543C12DEA5F90E1FD5 /* PBXTargetDependency */,
+				D162E66D3DA129CE83D648612CB75E89 /* PBXTargetDependency */,
 			);
 			name = GQPaymentIOSSDK;
 		};
@@ -37,30 +36,20 @@
 				6F0E77122DA18BC6659DF8CEED06A551 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				0FDC48460892D55FB64BA57B80EDE09F /* PBXTargetDependency */,
+				2608E30BF3172402783E8F7B85C8E2EB /* PBXTargetDependency */,
 			);
 			name = CashfreePG;
 		};
 		4AF633B23960BBF278E08C0652E9465B /* CashfreePGCoreSDK */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 20412BB6ED0F173BF5B07B857BDEA18F /* Build configuration list for PBXAggregateTarget "CashfreePGCoreSDK" */;
+			buildConfigurationList = 2166C12BE6C86893801134861E560640 /* Build configuration list for PBXAggregateTarget "CashfreePGCoreSDK" */;
 			buildPhases = (
-				57E1E3E570653459B9307FEAA476F9D4 /* [CP] Copy XCFrameworks */,
+				63CF2CBBE04FF53EF6D24EB95258A4D1 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				3DFF8A8C25FAAA24BA3764533482A705 /* PBXTargetDependency */,
+				8185D63BE0A245E03FCB3FAD28C38FF7 /* PBXTargetDependency */,
 			);
 			name = CashfreePGCoreSDK;
-		};
-		60A83753E34FBEF1058D609F911A047F /* Easebuzz */ = {
-			isa = PBXAggregateTarget;
-			buildConfigurationList = 67C28C494CFD6C686FD508125477E300 /* Build configuration list for PBXAggregateTarget "Easebuzz" */;
-			buildPhases = (
-				3538668A7D096427AA060F7BB140800A /* [CP] Copy XCFrameworks */,
-			);
-			dependencies = (
-			);
-			name = Easebuzz;
 		};
 		684F3DFABF8D283354B97A5625178BA8 /* CashfreeAnalyticsSDK */ = {
 			isa = PBXAggregateTarget;
@@ -69,26 +58,26 @@
 				B05114688CDDC2583BFCB022B458BA74 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				4C99ABB9307B327A807E34C22D154534 /* PBXTargetDependency */,
+				6AECC47AED7D5F45BC49DF160E57ACA9 /* PBXTargetDependency */,
 			);
 			name = CashfreeAnalyticsSDK;
 		};
 		7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 6EC801B544C50C428B229DA0DB5A0061 /* Build configuration list for PBXAggregateTarget "CashfreePGUISDK" */;
+			buildConfigurationList = 5DBE20D93519B34D27E282A3F8163159 /* Build configuration list for PBXAggregateTarget "CashfreePGUISDK" */;
 			buildPhases = (
-				F35AFE51C39AFCD10A03668926E8F1A1 /* [CP] Copy XCFrameworks */,
+				D7BB9566ACF0C1590560A12BA8AF9B17 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				B5EBA70CBA633B396FB9C3C516BDF751 /* PBXTargetDependency */,
+				6E2260C3D67108C92602A08381D6F318 /* PBXTargetDependency */,
 			);
 			name = CashfreePGUISDK;
 		};
 		84CA3424E172CD651235AF0783D01D39 /* razorpay-pod */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 5EB7ABE34869A2C7137224F5E5F51321 /* Build configuration list for PBXAggregateTarget "razorpay-pod" */;
+			buildConfigurationList = 681DC759F4CE43D225F4B360DC17C4E9 /* Build configuration list for PBXAggregateTarget "razorpay-pod" */;
 			buildPhases = (
-				9C60121C66A54CD1D8ADBE877EB1670F /* [CP] Copy XCFrameworks */,
+				FDB5D7663C517C004713449421EED90E /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
 			);
@@ -97,186 +86,168 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		00D7037BEA605CACE8F2A462AAD03FE8 /* Pods-GQPaymentIOSSDK_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C05B53944199AFB590FD133EA0BB277 /* Pods-GQPaymentIOSSDK_Example-dummy.m */; };
-		218664DEBB4A5C1CC826556FDA895850 /* Pods-GQPaymentIOSSDK_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B01664A57450ECF9FB207ED16E73172 /* Pods-GQPaymentIOSSDK_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		22B6A3335F9BC1F21E42A71AD31B43EB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		0D802451A55C6BD83C5294A0DBBC3343 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		2A914079AAE4D8BD738527A9B7D6A5DB /* Pods-GQPaymentIOSSDK_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3A3B61C8A323399CD7ED5CC60BA7A52F /* Pods-GQPaymentIOSSDK_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		3A339BEC4DB05467A72EF04559A8CA7A /* Pods-GQPaymentIOSSDK_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A2EDACF4926A9BAFD80CA6F440D30335 /* Pods-GQPaymentIOSSDK_Tests-dummy.m */; };
+		4D56D2EB7B762ED3327D180EF649990D /* Pods-GQPaymentIOSSDK_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B01664A57450ECF9FB207ED16E73172 /* Pods-GQPaymentIOSSDK_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		C84A0217936D30DDF16FD3D1B5008513 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		D1A147898F26E7E5FA5DA34E3AE481BF /* Pods-GQPaymentIOSSDK_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C05B53944199AFB590FD133EA0BB277 /* Pods-GQPaymentIOSSDK_Example-dummy.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		2920D9B9CFA23E3E8868E7DF7912711B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 49274DFBB344E7C19D408A86745C5224;
-			remoteInfo = CashfreePG;
-		};
-		4C8B069A3AD6D86000BA9C16C7500E5E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 84CA3424E172CD651235AF0783D01D39;
-			remoteInfo = "razorpay-pod";
-		};
-		617B5BB77D53AB0D2C23F78037172554 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 684F3DFABF8D283354B97A5625178BA8;
-			remoteInfo = CashfreeAnalyticsSDK;
-		};
-		7AAEC40C5AB2F175EB15888183FCAA54 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 32266CC76CA974DC28672C80924B4378;
-			remoteInfo = CFNetworkSDK;
-		};
-		7FE6685914F59BCB67CFF1EC3D7447C2 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 60A83753E34FBEF1058D609F911A047F;
-			remoteInfo = Easebuzz;
-		};
-		8F10E9E079F3ED05F313CF0E98CC1084 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 684F3DFABF8D283354B97A5625178BA8;
-			remoteInfo = CashfreeAnalyticsSDK;
-		};
-		8FAF06DBF288E666C505B1D76DD4EB11 /* PBXContainerItemProxy */ = {
+		1E2FEDAA9D1FD8812F3FB5BD720BE0FE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 4AF633B23960BBF278E08C0652E9465B;
 			remoteInfo = CashfreePGCoreSDK;
 		};
-		9747F4FCFE97D69BE6341317A697A6E9 /* PBXContainerItemProxy */ = {
+		1FC1032B3F293B80D03425A8951E3CDB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32266CC76CA974DC28672C80924B4378;
+			remoteInfo = CFNetworkSDK;
+		};
+		3131A65EEEEAF6A1A165095237B23461 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 84CA3424E172CD651235AF0783D01D39;
 			remoteInfo = "razorpay-pod";
 		};
-		9FA56426C920008E263BE32CE22021A6 /* PBXContainerItemProxy */ = {
+		3ED463F7334FA1758C3BAAC06DD642A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 684F3DFABF8D283354B97A5625178BA8;
+			remoteInfo = CashfreeAnalyticsSDK;
+		};
+		3FFB3BF0C6F420536DAE605CE9E506BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AF633B23960BBF278E08C0652E9465B;
+			remoteInfo = CashfreePGCoreSDK;
+		};
+		40BB35CDC92BBE7C3620A3DBACF5F551 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 043DB3D012F972FE08D723ED99B61989;
 			remoteInfo = "Pods-GQPaymentIOSSDK_Example";
 		};
-		B2E334A65E63E019AF6C4E2C1DE52392 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 60A83753E34FBEF1058D609F911A047F;
-			remoteInfo = Easebuzz;
-		};
-		B4830B368457EE4C9D9401A4367C86B8 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 49274DFBB344E7C19D408A86745C5224;
-			remoteInfo = CashfreePG;
-		};
-		B781688D13F3CDC015143364B31095FF /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 7EA69CDA8EB50641DFFEC1D930A028D6;
-			remoteInfo = CashfreePGUISDK;
-		};
-		CDD78C4611F10DA8733677790290349F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 06BCAD08EA1813779A2F65128C08FDA7;
-			remoteInfo = GQPaymentIOSSDK;
-		};
-		CF9792C4A9CB92321121EE9C95B29AB9 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 4AF633B23960BBF278E08C0652E9465B;
-			remoteInfo = CashfreePGCoreSDK;
-		};
-		D057AFBDE7F473646575273C6C81EE9C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 7EA69CDA8EB50641DFFEC1D930A028D6;
-			remoteInfo = CashfreePGUISDK;
-		};
-		F20E2C00EE357F2BF11F61AC06221149 /* PBXContainerItemProxy */ = {
+		73F74F018D3A2D94692C12820F672C21 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 32266CC76CA974DC28672C80924B4378;
 			remoteInfo = CFNetworkSDK;
 		};
+		83C6A4842DB783671B34F12978DA2795 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06BCAD08EA1813779A2F65128C08FDA7;
+			remoteInfo = GQPaymentIOSSDK;
+		};
+		9ECEA91A43F016C212EDB7A6A64FF698 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49274DFBB344E7C19D408A86745C5224;
+			remoteInfo = CashfreePG;
+		};
+		A720F0D9B3EAD1D234B19812C24FDBB1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7EA69CDA8EB50641DFFEC1D930A028D6;
+			remoteInfo = CashfreePGUISDK;
+		};
+		AA85D2021552681B89DCC268D51B746B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49274DFBB344E7C19D408A86745C5224;
+			remoteInfo = CashfreePG;
+		};
+		B626E027FCC700205864B4E282BECFD3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 684F3DFABF8D283354B97A5625178BA8;
+			remoteInfo = CashfreeAnalyticsSDK;
+		};
+		E8BCF2FD3CEA571DF6E5D9A47C3DCF98 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7EA69CDA8EB50641DFFEC1D930A028D6;
+			remoteInfo = CashfreePGUISDK;
+		};
+		F63A7753B008076D84187F877C7A0C73 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84CA3424E172CD651235AF0783D01D39;
+			remoteInfo = "razorpay-pod";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		00879B11B77777CCA3001DF4A66AFDE2 /* CashfreePG.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePG.xcframework; sourceTree = "<group>"; };
+		05A45914A644AEC26BB43DAB0AB00ADA /* razorpay-pod.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "razorpay-pod.release.xcconfig"; sourceTree = "<group>"; };
+		0BB08547610C19AC5D32F9A2FF0EF774 /* CashfreePGUISDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePGUISDK-xcframeworks.sh"; sourceTree = "<group>"; };
 		0CEB6873A58413926604B14B5D79C0D0 /* Pods-GQPaymentIOSSDK_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GQPaymentIOSSDK_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		13A6CFE955C53944FD2311D1409D135F /* CashfreeAnalyticsSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreeAnalyticsSDK.xcframework; sourceTree = "<group>"; };
 		13E3F94D1B6EFE3684942B142290C8CD /* GQPaymentIOSSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GQPaymentIOSSDK.release.xcconfig; sourceTree = "<group>"; };
-		1B2F612ED465C0D58B8A6880A1382EFE /* CashfreePG-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePG-xcframeworks.sh"; sourceTree = "<group>"; };
+		1A55946E6389A309C885A89D23F042E1 /* CFNetworkSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CFNetworkSDK.debug.xcconfig; sourceTree = "<group>"; };
+		2B31137109D527BF4A2F9F20AB1A8D9C /* razorpay-pod.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "razorpay-pod.debug.xcconfig"; sourceTree = "<group>"; };
 		2C05B53944199AFB590FD133EA0BB277 /* Pods-GQPaymentIOSSDK_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GQPaymentIOSSDK_Example-dummy.m"; sourceTree = "<group>"; };
-		2DE9F824F5E1C50D51D1B31D343F1E7A /* Easebuzz.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = Easebuzz.xcframework; sourceTree = "<group>"; };
-		302F12B76FCFC1F9AD8C8659C254B6D2 /* CashfreePGUISDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePGUISDK.xcframework; sourceTree = "<group>"; };
 		33B9F9C2DD9D3235AE1D10A384FD9D29 /* Pods-GQPaymentIOSSDK_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GQPaymentIOSSDK_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		38656C35B39DE8DBF0A1CD7B1B2D410F /* razorpay-pod.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "razorpay-pod.debug.xcconfig"; sourceTree = "<group>"; };
 		3A3B61C8A323399CD7ED5CC60BA7A52F /* Pods-GQPaymentIOSSDK_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GQPaymentIOSSDK_Tests-umbrella.h"; sourceTree = "<group>"; };
-		3DF237C2687D640DB24BCE882AF0B536 /* CFNetworkSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CFNetworkSDK.xcframework; sourceTree = "<group>"; };
+		3F42669A7D5900AA4D6D055C18CC6470 /* CashfreePGUISDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePGUISDK.xcframework; sourceTree = "<group>"; };
 		41AD5D84756317C3D2984C90072A60A6 /* Pods-GQPaymentIOSSDK_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GQPaymentIOSSDK_Example.release.xcconfig"; sourceTree = "<group>"; };
 		429EFC5E05579BD3049B0827900B04CD /* Pods-GQPaymentIOSSDK_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GQPaymentIOSSDK_Tests.modulemap"; sourceTree = "<group>"; };
-		42D6499B9E466C69BD9B74651F64E0AB /* Easebuzz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Easebuzz.debug.xcconfig; sourceTree = "<group>"; };
 		4BC0139231088F85BF70C3BEB2301D1A /* Pods-GQPaymentIOSSDK_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GQPaymentIOSSDK_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		4FFF674EBB832B713AB8B2284FF95602 /* CashfreeAnalyticsSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreeAnalyticsSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		584B3CDE233B7469A31BC450666A173B /* CashfreeAnalyticsSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreeAnalyticsSDK.debug.xcconfig; sourceTree = "<group>"; };
 		58F8A938F9D2BFF4FF4971E53F141D4C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		5F0F3048A7F77A62B99EB8CFAAF50876 /* CashfreeAnalyticsSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreeAnalyticsSDK.xcframework; sourceTree = "<group>"; };
-		610870829F5742CC325AC225F6B66F9E /* CashfreePGCoreSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePGCoreSDK.xcframework; sourceTree = "<group>"; };
+		5972332D7BD01D8638D8B64065F5B0F4 /* CashfreeAnalyticsSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreeAnalyticsSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		59D3601CE5890124F639C404A73111B5 /* CashfreePGCoreSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePGCoreSDK.xcframework; sourceTree = "<group>"; };
+		5A31B5E028D7B8DB3F17C44E3CDF963A /* CashfreePGUISDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGUISDK.release.xcconfig; sourceTree = "<group>"; };
+		631660C74D851B763CA5D19DFFF73306 /* Razorpay.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = Razorpay.xcframework; path = Pod/Razorpay.xcframework; sourceTree = "<group>"; };
 		6338B5F7007B1DFAFCB9D1CEE81E3F7D /* Pods-GQPaymentIOSSDK_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GQPaymentIOSSDK_Example"; path = Pods_GQPaymentIOSSDK_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		6A2B101DFBB028F72328EFE719A27DCC /* CashfreePGUISDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePGUISDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		66EAE81C5C74EB910D81947D6C4242B1 /* CashfreePG-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePG-xcframeworks.sh"; sourceTree = "<group>"; };
+		673100E30AB741B7547DA00B36F78E35 /* CashfreePGCoreSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGCoreSDK.release.xcconfig; sourceTree = "<group>"; };
 		74A2A0EC57C4D30994466CD6E0DE86BA /* Pods-GQPaymentIOSSDK_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GQPaymentIOSSDK_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		76A5F36C2F01E6BDC778E886E19D65F0 /* CashfreePGCoreSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGCoreSDK.debug.xcconfig; sourceTree = "<group>"; };
-		79732590BEA3E17DB52E2F5EF255B3B3 /* CashfreePGCoreSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGCoreSDK.release.xcconfig; sourceTree = "<group>"; };
 		7DFEA779F02ECF74C4A70CD186F92170 /* Pods-GQPaymentIOSSDK_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GQPaymentIOSSDK_Tests"; path = Pods_GQPaymentIOSSDK_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		822152333975DD410D9921EC221848E0 /* Razorpay.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = Razorpay.xcframework; path = Pod/Razorpay.xcframework; sourceTree = "<group>"; };
 		83BEDB789BD3EF1B1130C0DB0D6C55F0 /* Pods-GQPaymentIOSSDK_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GQPaymentIOSSDK_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		847D2E7741FE4494FC50BAE03C249061 /* Pods-GQPaymentIOSSDK_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GQPaymentIOSSDK_Example-Info.plist"; sourceTree = "<group>"; };
-		8A3A8E91ADC622F0EBE11DF0EC074127 /* CFNetworkSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CFNetworkSDK.release.xcconfig; sourceTree = "<group>"; };
-		8CC2B1A7588A071991C190DA2CECF82D /* CashfreePGCoreSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePGCoreSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		875D53274149774380C82E405300A24D /* CashfreePG.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePG.debug.xcconfig; sourceTree = "<group>"; };
+		96DA31CD68E22CAE040573116F4FC35E /* CFNetworkSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CFNetworkSDK.release.xcconfig; sourceTree = "<group>"; };
 		971FB155C46E5CFE02CC5E359E26DE35 /* Pods-GQPaymentIOSSDK_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GQPaymentIOSSDK_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		978D14F2838070E7D51373FE319732A9 /* CFNetworkSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CFNetworkSDK.xcframework; sourceTree = "<group>"; };
+		997129992EBAE2E6018E2FF7BFE476AA /* CashfreePGUISDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGUISDK.debug.xcconfig; sourceTree = "<group>"; };
 		9B01664A57450ECF9FB207ED16E73172 /* Pods-GQPaymentIOSSDK_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GQPaymentIOSSDK_Example-umbrella.h"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A2EDACF4926A9BAFD80CA6F440D30335 /* Pods-GQPaymentIOSSDK_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GQPaymentIOSSDK_Tests-dummy.m"; sourceTree = "<group>"; };
 		A5C3CB9BED4B35DEAB1C52400B3331F3 /* Pods-GQPaymentIOSSDK_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GQPaymentIOSSDK_Tests-Info.plist"; sourceTree = "<group>"; };
-		A7FBB2F070181FA6927DDFF4B16E0F38 /* CashfreePG.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePG.debug.xcconfig; sourceTree = "<group>"; };
-		AE3C4DC2AE607DCA00B7BE0DA9310205 /* Easebuzz-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Easebuzz-xcframeworks.sh"; sourceTree = "<group>"; };
+		A8E4F51DFA6E0325D39D5EB3D3B6DA6A /* CFNetworkSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CFNetworkSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		AA28968DD7691E7727E2775A69883177 /* CashfreeAnalyticsSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreeAnalyticsSDK.release.xcconfig; sourceTree = "<group>"; };
 		AED2320AABF051DFC04B03B217C639F0 /* GQPaymentIOSSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GQPaymentIOSSDK.debug.xcconfig; sourceTree = "<group>"; };
-		B2370A6F53CD1A720160087DA30719D3 /* CFNetworkSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CFNetworkSDK-xcframeworks.sh"; sourceTree = "<group>"; };
-		B4847B178D58000EDBBFDD6192AA3163 /* razorpay-pod-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "razorpay-pod-xcframeworks.sh"; sourceTree = "<group>"; };
+		B3018E1E0DE3F05B55FA5A376FD27960 /* razorpay-pod-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "razorpay-pod-xcframeworks.sh"; sourceTree = "<group>"; };
 		B588CA2965D92CEF7626FD1643C35E4D /* GQPaymentIOSSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = GQPaymentIOSSDK.xcframework; sourceTree = "<group>"; };
 		BAAB73463F10F5EE79F2BDC8E59D167B /* Pods-GQPaymentIOSSDK_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GQPaymentIOSSDK_Example-acknowledgements.plist"; sourceTree = "<group>"; };
 		BCE156C451E8BC95BBF1FF659DAED47B /* Pods-GQPaymentIOSSDK_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GQPaymentIOSSDK_Example-frameworks.sh"; sourceTree = "<group>"; };
 		BF1649C5BA88A039AB4291E2F969EEC8 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		C0A6FA8D4581F46D2781BB7DF966B827 /* GQPaymentIOSSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "GQPaymentIOSSDK-xcframeworks.sh"; sourceTree = "<group>"; };
-		C57E3584278260C6162DEBF63C18268E /* CashfreeAnalyticsSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreeAnalyticsSDK.release.xcconfig; sourceTree = "<group>"; };
+		C3A8F2CAEA006D9D513FCE1C46B8496F /* CashfreePGCoreSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "CashfreePGCoreSDK-xcframeworks.sh"; sourceTree = "<group>"; };
 		C8129AE90B496CCF4BB60713F91878BC /* GQPaymentIOSSDK.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GQPaymentIOSSDK.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		CA9D220ED92772E34873F71CA58F167C /* Pods-GQPaymentIOSSDK_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GQPaymentIOSSDK_Example.modulemap"; sourceTree = "<group>"; };
-		D0B7F240F8BA83A09CD94D2FDC4D2897 /* CashfreePGUISDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGUISDK.release.xcconfig; sourceTree = "<group>"; };
-		D933C53E75AD9BB1C4668803F7A3E42D /* CFNetworkSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CFNetworkSDK.debug.xcconfig; sourceTree = "<group>"; };
-		E2ED473B2C1AEFE1221CE746F537F3A6 /* razorpay-pod.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "razorpay-pod.release.xcconfig"; sourceTree = "<group>"; };
-		E392DE7A759C20E8D4A554A853B631AF /* CashfreePGUISDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGUISDK.debug.xcconfig; sourceTree = "<group>"; };
-		F0541088E724C55AFB5ADEA543BCD8A0 /* CashfreePG.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePG.release.xcconfig; sourceTree = "<group>"; };
-		F765A1664D980338A19A6A09E5B665BA /* CashfreeAnalyticsSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreeAnalyticsSDK.debug.xcconfig; sourceTree = "<group>"; };
-		FC188022B1FB2C635DA8D0DF590D13C9 /* Easebuzz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Easebuzz.release.xcconfig; sourceTree = "<group>"; };
+		EC54BCB3F122650904D678B66BF563D8 /* CashfreePGCoreSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePGCoreSDK.debug.xcconfig; sourceTree = "<group>"; };
+		EFB7FD71392F1D4CDFB8BBB01B9C35EA /* CashfreePG.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CashfreePG.release.xcconfig; sourceTree = "<group>"; };
+		FB9D66144C68FBEF9263519E48B15117 /* CashfreePG.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = CashfreePG.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -288,11 +259,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		67D3C32869E0E4CF9DC0781291569829 /* Frameworks */ = {
+		67ACAB3C31CE394158D697A2B4D13D0B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22B6A3335F9BC1F21E42A71AD31B43EB /* Foundation.framework in Frameworks */,
+				0D802451A55C6BD83C5294A0DBBC3343 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -309,56 +280,6 @@
 			name = Pod;
 			sourceTree = "<group>";
 		};
-		0930164E76664D59E00918A95EBE760F /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				00879B11B77777CCA3001DF4A66AFDE2 /* CashfreePG.xcframework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		1549BBF8E071427E874F99A5D97D3E78 /* CashfreePG */ = {
-			isa = PBXGroup;
-			children = (
-				0930164E76664D59E00918A95EBE760F /* Frameworks */,
-				BE50BA98D373945857F7701AC5EED316 /* Support Files */,
-			);
-			name = CashfreePG;
-			path = CashfreePG;
-			sourceTree = "<group>";
-		};
-		166EA993FB9DCC042BC809DFDDA06238 /* razorpay-pod */ = {
-			isa = PBXGroup;
-			children = (
-				F3EF6F657B5B3F445BF61488ACF49800 /* Frameworks */,
-				870D8A449C484EC84E7CC91C5FA1663C /* Support Files */,
-			);
-			name = "razorpay-pod";
-			path = "razorpay-pod";
-			sourceTree = "<group>";
-		};
-		20D7A215EAE489F8C90FDD42DBD6432B /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				B2370A6F53CD1A720160087DA30719D3 /* CFNetworkSDK-xcframeworks.sh */,
-				D933C53E75AD9BB1C4668803F7A3E42D /* CFNetworkSDK.debug.xcconfig */,
-				8A3A8E91ADC622F0EBE11DF0EC074127 /* CFNetworkSDK.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/CFNetworkSDK";
-			sourceTree = "<group>";
-		};
-		23F68F8077EAA48A73412580626DDD72 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				4FFF674EBB832B713AB8B2284FF95602 /* CashfreeAnalyticsSDK-xcframeworks.sh */,
-				F765A1664D980338A19A6A09E5B665BA /* CashfreeAnalyticsSDK.debug.xcconfig */,
-				C57E3584278260C6162DEBF63C18268E /* CashfreeAnalyticsSDK.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/CashfreeAnalyticsSDK";
-			sourceTree = "<group>";
-		};
 		26646BFF01CE7B01549512D2E6E28D87 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -367,28 +288,34 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		3577B49DF5E4FD4E661FB75BD301671B /* Frameworks */ = {
+		408E31BA3CA9737DA07D4D329B88472A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				5F0F3048A7F77A62B99EB8CFAAF50876 /* CashfreeAnalyticsSDK.xcframework */,
+				631660C74D851B763CA5D19DFFF73306 /* Razorpay.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		39EC40D272135359C534E4CC565C5F6B /* Frameworks */ = {
+		41DE8999986EE07146B8AFDFD9470338 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				610870829F5742CC325AC225F6B66F9E /* CashfreePGCoreSDK.xcframework */,
+				C3A8F2CAEA006D9D513FCE1C46B8496F /* CashfreePGCoreSDK-xcframeworks.sh */,
+				EC54BCB3F122650904D678B66BF563D8 /* CashfreePGCoreSDK.debug.xcconfig */,
+				673100E30AB741B7547DA00B36F78E35 /* CashfreePGCoreSDK.release.xcconfig */,
 			);
-			name = Frameworks;
+			name = "Support Files";
+			path = "../Target Support Files/CashfreePGCoreSDK";
 			sourceTree = "<group>";
 		};
-		52A1F06C7A7540F3EAB42D29E47A0FCC /* Frameworks */ = {
+		4941BCFEBDDE9D959B71870AAE3A90D2 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				302F12B76FCFC1F9AD8C8659C254B6D2 /* CashfreePGUISDK.xcframework */,
+				B3018E1E0DE3F05B55FA5A376FD27960 /* razorpay-pod-xcframeworks.sh */,
+				2B31137109D527BF4A2F9F20AB1A8D9C /* razorpay-pod.debug.xcconfig */,
+				05A45914A644AEC26BB43DAB0AB00ADA /* razorpay-pod.release.xcconfig */,
 			);
-			name = Frameworks;
+			name = "Support Files";
+			path = "../Target Support Files/razorpay-pod";
 			sourceTree = "<group>";
 		};
 		5DEF66E4D21B8C22C5A483050DCB0D56 /* Support Files */ = {
@@ -400,6 +327,32 @@
 			);
 			name = "Support Files";
 			path = "Example/Pods/Target Support Files/GQPaymentIOSSDK";
+			sourceTree = "<group>";
+		};
+		60D6297DE25391CDB355678C18569291 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				978D14F2838070E7D51373FE319732A9 /* CFNetworkSDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		62314135D280C314C5DA645FBD41CEE1 /* razorpay-pod */ = {
+			isa = PBXGroup;
+			children = (
+				408E31BA3CA9737DA07D4D329B88472A /* Frameworks */,
+				4941BCFEBDDE9D959B71870AAE3A90D2 /* Support Files */,
+			);
+			name = "razorpay-pod";
+			path = "razorpay-pod";
+			sourceTree = "<group>";
+		};
+		6B9E84D2139335A3C7EA9A6DEF25E517 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				59D3601CE5890124F639C404A73111B5 /* CashfreePGCoreSDK.xcframework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		7075F577C2D7992B1C1FB28687076EB9 /* Pods-GQPaymentIOSSDK_Tests */ = {
@@ -418,63 +371,43 @@
 			path = "Target Support Files/Pods-GQPaymentIOSSDK_Tests";
 			sourceTree = "<group>";
 		};
-		786FAB3182260794FF854B65A2B95347 /* Support Files */ = {
+		74048C2D3D44C864C3E065334D52CACD /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				AE3C4DC2AE607DCA00B7BE0DA9310205 /* Easebuzz-xcframeworks.sh */,
-				42D6499B9E466C69BD9B74651F64E0AB /* Easebuzz.debug.xcconfig */,
-				FC188022B1FB2C635DA8D0DF590D13C9 /* Easebuzz.release.xcconfig */,
+				E9D96B6D7DEA8527487EB5F424030462 /* CashfreeAnalyticsSDK */,
+				F51B803667C4461119B703F87514B2BC /* CashfreePG */,
+				96109F5F6A4BF51CB6DC9358732638AF /* CashfreePGCoreSDK */,
+				EEE997DA2D0A39C220A6CD6A0DD925F8 /* CashfreePGUISDK */,
+				E871573A9D7718C4EC3617BD21E9B072 /* CFNetworkSDK */,
+				62314135D280C314C5DA645FBD41CEE1 /* razorpay-pod */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/Easebuzz";
+			name = Pods;
 			sourceTree = "<group>";
 		};
-		85858794EF3D7F0F06B3D076EF26BA00 /* Support Files */ = {
+		7AC7C8AC6F430832EF0900B00BAD16C4 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				6A2B101DFBB028F72328EFE719A27DCC /* CashfreePGUISDK-xcframeworks.sh */,
-				E392DE7A759C20E8D4A554A853B631AF /* CashfreePGUISDK.debug.xcconfig */,
-				D0B7F240F8BA83A09CD94D2FDC4D2897 /* CashfreePGUISDK.release.xcconfig */,
+				5972332D7BD01D8638D8B64065F5B0F4 /* CashfreeAnalyticsSDK-xcframeworks.sh */,
+				584B3CDE233B7469A31BC450666A173B /* CashfreeAnalyticsSDK.debug.xcconfig */,
+				AA28968DD7691E7727E2775A69883177 /* CashfreeAnalyticsSDK.release.xcconfig */,
 			);
 			name = "Support Files";
-			path = "../Target Support Files/CashfreePGUISDK";
+			path = "../Target Support Files/CashfreeAnalyticsSDK";
 			sourceTree = "<group>";
 		};
-		870D8A449C484EC84E7CC91C5FA1663C /* Support Files */ = {
+		894578B8A954D961C425D0029870E112 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				B4847B178D58000EDBBFDD6192AA3163 /* razorpay-pod-xcframeworks.sh */,
-				38656C35B39DE8DBF0A1CD7B1B2D410F /* razorpay-pod.debug.xcconfig */,
-				E2ED473B2C1AEFE1221CE746F537F3A6 /* razorpay-pod.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/razorpay-pod";
-			sourceTree = "<group>";
-		};
-		87480A099F961E01C0245363CDB0EABC /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				8CC2B1A7588A071991C190DA2CECF82D /* CashfreePGCoreSDK-xcframeworks.sh */,
-				76A5F36C2F01E6BDC778E886E19D65F0 /* CashfreePGCoreSDK.debug.xcconfig */,
-				79732590BEA3E17DB52E2F5EF255B3B3 /* CashfreePGCoreSDK.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/CashfreePGCoreSDK";
-			sourceTree = "<group>";
-		};
-		89DEE46A3EB1BC9ADFB8A9961C6DE400 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				2DE9F824F5E1C50D51D1B31D343F1E7A /* Easebuzz.xcframework */,
+				FB9D66144C68FBEF9263519E48B15117 /* CashfreePG.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		966704D31CD9163BB39CE492ACC80DA9 /* CashfreePGCoreSDK */ = {
+		96109F5F6A4BF51CB6DC9358732638AF /* CashfreePGCoreSDK */ = {
 			isa = PBXGroup;
 			children = (
-				39EC40D272135359C534E4CC565C5F6B /* Frameworks */,
-				87480A099F961E01C0245363CDB0EABC /* Support Files */,
+				6B9E84D2139335A3C7EA9A6DEF25E517 /* Frameworks */,
+				41DE8999986EE07146B8AFDFD9470338 /* Support Files */,
 			);
 			name = CashfreePGCoreSDK;
 			path = CashfreePGCoreSDK;
@@ -508,6 +441,36 @@
 			path = "Target Support Files/Pods-GQPaymentIOSSDK_Example";
 			sourceTree = "<group>";
 		};
+		A01553DC25190259CCCEB70C1110D485 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3F42669A7D5900AA4D6D055C18CC6470 /* CashfreePGUISDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A9649D40AD9409F0DB4F9E75C347AEC1 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0BB08547610C19AC5D32F9A2FF0EF774 /* CashfreePGUISDK-xcframeworks.sh */,
+				997129992EBAE2E6018E2FF7BFE476AA /* CashfreePGUISDK.debug.xcconfig */,
+				5A31B5E028D7B8DB3F17C44E3CDF963A /* CashfreePGUISDK.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CashfreePGUISDK";
+			sourceTree = "<group>";
+		};
+		AD2B23D46BA9165F7540E5691EEFF01C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A8E4F51DFA6E0325D39D5EB3D3B6DA6A /* CFNetworkSDK-xcframeworks.sh */,
+				1A55946E6389A309C885A89D23F042E1 /* CFNetworkSDK.debug.xcconfig */,
+				96DA31CD68E22CAE040573116F4FC35E /* CFNetworkSDK.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CFNetworkSDK";
+			sourceTree = "<group>";
+		};
 		AF472C6BE49CC896F89F31C33A8D64BA /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -517,57 +480,12 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		B2B68073FB6AF7786900F3542CDD2880 /* Pods */ = {
+		C3CCDE5220D7BA3B692291538A6D823A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				BA4BB3436E3641C388C8F0387FA26651 /* CashfreeAnalyticsSDK */,
-				1549BBF8E071427E874F99A5D97D3E78 /* CashfreePG */,
-				966704D31CD9163BB39CE492ACC80DA9 /* CashfreePGCoreSDK */,
-				FBB8D62343F035C3D2680A218A7AFAB0 /* CashfreePGUISDK */,
-				B43BADC686B4DDEC0E88C708FFAF3D51 /* CFNetworkSDK */,
-				F41E4FF8E96A5C0161295FF6D7E4A71E /* Easebuzz */,
-				166EA993FB9DCC042BC809DFDDA06238 /* razorpay-pod */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		B43BADC686B4DDEC0E88C708FFAF3D51 /* CFNetworkSDK */ = {
-			isa = PBXGroup;
-			children = (
-				BCF2853193E708B83C982E4F12F61445 /* Frameworks */,
-				20D7A215EAE489F8C90FDD42DBD6432B /* Support Files */,
-			);
-			name = CFNetworkSDK;
-			path = CFNetworkSDK;
-			sourceTree = "<group>";
-		};
-		BA4BB3436E3641C388C8F0387FA26651 /* CashfreeAnalyticsSDK */ = {
-			isa = PBXGroup;
-			children = (
-				3577B49DF5E4FD4E661FB75BD301671B /* Frameworks */,
-				23F68F8077EAA48A73412580626DDD72 /* Support Files */,
-			);
-			name = CashfreeAnalyticsSDK;
-			path = CashfreeAnalyticsSDK;
-			sourceTree = "<group>";
-		};
-		BCF2853193E708B83C982E4F12F61445 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				3DF237C2687D640DB24BCE882AF0B536 /* CFNetworkSDK.xcframework */,
+				13A6CFE955C53944FD2311D1409D135F /* CashfreeAnalyticsSDK.xcframework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		BE50BA98D373945857F7701AC5EED316 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				1B2F612ED465C0D58B8A6880A1382EFE /* CashfreePG-xcframeworks.sh */,
-				A7FBB2F070181FA6927DDFF4B16E0F38 /* CashfreePG.debug.xcconfig */,
-				F0541088E724C55AFB5ADEA543BCD8A0 /* CashfreePG.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/CashfreePG";
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
@@ -576,7 +494,7 @@
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				F0E5AF7C37135CCCF06067E4D4F21A6E /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				B2B68073FB6AF7786900F3542CDD2880 /* Pods */,
+				74048C2D3D44C864C3E065334D52CACD /* Pods */,
 				AF472C6BE49CC896F89F31C33A8D64BA /* Products */,
 				E476F9C443EFEA3A2F28A2EC9D20E0B6 /* Targets Support Files */,
 			);
@@ -588,6 +506,17 @@
 				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E3B7D75FE87A99BCDE9F1232C2C40656 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				66EAE81C5C74EB910D81947D6C4242B1 /* CashfreePG-xcframeworks.sh */,
+				875D53274149774380C82E405300A24D /* CashfreePG.debug.xcconfig */,
+				EFB7FD71392F1D4CDFB8BBB01B9C35EA /* CashfreePG.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CashfreePG";
 			sourceTree = "<group>";
 		};
 		E476F9C443EFEA3A2F28A2EC9D20E0B6 /* Targets Support Files */ = {
@@ -607,6 +536,36 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
+		E871573A9D7718C4EC3617BD21E9B072 /* CFNetworkSDK */ = {
+			isa = PBXGroup;
+			children = (
+				60D6297DE25391CDB355678C18569291 /* Frameworks */,
+				AD2B23D46BA9165F7540E5691EEFF01C /* Support Files */,
+			);
+			name = CFNetworkSDK;
+			path = CFNetworkSDK;
+			sourceTree = "<group>";
+		};
+		E9D96B6D7DEA8527487EB5F424030462 /* CashfreeAnalyticsSDK */ = {
+			isa = PBXGroup;
+			children = (
+				C3CCDE5220D7BA3B692291538A6D823A /* Frameworks */,
+				7AC7C8AC6F430832EF0900B00BAD16C4 /* Support Files */,
+			);
+			name = CashfreeAnalyticsSDK;
+			path = CashfreeAnalyticsSDK;
+			sourceTree = "<group>";
+		};
+		EEE997DA2D0A39C220A6CD6A0DD925F8 /* CashfreePGUISDK */ = {
+			isa = PBXGroup;
+			children = (
+				A01553DC25190259CCCEB70C1110D485 /* Frameworks */,
+				A9649D40AD9409F0DB4F9E75C347AEC1 /* Support Files */,
+			);
+			name = CashfreePGUISDK;
+			path = CashfreePGUISDK;
+			sourceTree = "<group>";
+		};
 		F0E5AF7C37135CCCF06067E4D4F21A6E /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
@@ -615,32 +574,14 @@
 			name = "Development Pods";
 			sourceTree = "<group>";
 		};
-		F3EF6F657B5B3F445BF61488ACF49800 /* Frameworks */ = {
+		F51B803667C4461119B703F87514B2BC /* CashfreePG */ = {
 			isa = PBXGroup;
 			children = (
-				822152333975DD410D9921EC221848E0 /* Razorpay.xcframework */,
+				894578B8A954D961C425D0029870E112 /* Frameworks */,
+				E3B7D75FE87A99BCDE9F1232C2C40656 /* Support Files */,
 			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		F41E4FF8E96A5C0161295FF6D7E4A71E /* Easebuzz */ = {
-			isa = PBXGroup;
-			children = (
-				89DEE46A3EB1BC9ADFB8A9961C6DE400 /* Frameworks */,
-				786FAB3182260794FF854B65A2B95347 /* Support Files */,
-			);
-			name = Easebuzz;
-			path = Easebuzz;
-			sourceTree = "<group>";
-		};
-		FBB8D62343F035C3D2680A218A7AFAB0 /* CashfreePGUISDK */ = {
-			isa = PBXGroup;
-			children = (
-				52A1F06C7A7540F3EAB42D29E47A0FCC /* Frameworks */,
-				85858794EF3D7F0F06B3D076EF26BA00 /* Support Files */,
-			);
-			name = CashfreePGUISDK;
-			path = CashfreePGUISDK;
+			name = CashfreePG;
+			path = CashfreePG;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -654,11 +595,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8F6E8F1A32D1AA2F0AC6E7F2FFD7C010 /* Headers */ = {
+		91C9F0CE080EEA6856F3D9502C54755B /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				218664DEBB4A5C1CC826556FDA895850 /* Pods-GQPaymentIOSSDK_Example-umbrella.h in Headers */,
+				4D56D2EB7B762ED3327D180EF649990D /* Pods-GQPaymentIOSSDK_Example-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -667,24 +608,23 @@
 /* Begin PBXNativeTarget section */
 		043DB3D012F972FE08D723ED99B61989 /* Pods-GQPaymentIOSSDK_Example */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BEAAA55659A4FC31B1276193D476A49F /* Build configuration list for PBXNativeTarget "Pods-GQPaymentIOSSDK_Example" */;
+			buildConfigurationList = E7CD35A30A02447FAA00570AF3B2628A /* Build configuration list for PBXNativeTarget "Pods-GQPaymentIOSSDK_Example" */;
 			buildPhases = (
-				8F6E8F1A32D1AA2F0AC6E7F2FFD7C010 /* Headers */,
-				1377AE48A40DAB3934120C8866F030C4 /* Sources */,
-				67D3C32869E0E4CF9DC0781291569829 /* Frameworks */,
-				686C89A274951C7E1A2508A0B345A5C2 /* Resources */,
+				91C9F0CE080EEA6856F3D9502C54755B /* Headers */,
+				6B03E9AE31053C9E2265CBDB0F17ED93 /* Sources */,
+				67ACAB3C31CE394158D697A2B4D13D0B /* Frameworks */,
+				E40A5CDBFED3A26439A3D3856B4BAB3A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				E51C848B5E1194C10DF9F95240518A8D /* PBXTargetDependency */,
-				1CFDE6C25E392CDA4F92D5FA617952DB /* PBXTargetDependency */,
-				DEB84A005DCC9C361C3EB9472DD082C4 /* PBXTargetDependency */,
-				01B341F0952486A8CA18FF71BE1BEC93 /* PBXTargetDependency */,
-				3D125D145C240DB2AEA980FE21717A3B /* PBXTargetDependency */,
-				4E3448200C2BA2F62C6CB7B6BDD9A3D0 /* PBXTargetDependency */,
-				8623DF16ABB2294B20BB2C2EDC357DBE /* PBXTargetDependency */,
-				56E6E369D8FB7033E33A29C546538406 /* PBXTargetDependency */,
+				7125CCCEB3C018E1928F0E76A7ED58E6 /* PBXTargetDependency */,
+				18E2E297E645196FD9CBA4DD2117A7B6 /* PBXTargetDependency */,
+				CE640593B71CB98483EDE5AC2D246E35 /* PBXTargetDependency */,
+				3660AE905790402D6B6B4D0CFC97AA4A /* PBXTargetDependency */,
+				A2406FB1297936BD543F5F7E8BFE751E /* PBXTargetDependency */,
+				104425DB372398AB402D69EE915461E5 /* PBXTargetDependency */,
+				7DC4F7C150CCF5E773DA8CB1D1CE6D6B /* PBXTargetDependency */,
 			);
 			name = "Pods-GQPaymentIOSSDK_Example";
 			productName = Pods_GQPaymentIOSSDK_Example;
@@ -703,7 +643,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				AC0A9B2D306B7021053F9DFF6F39B294 /* PBXTargetDependency */,
+				4DE26F52B0A0E639561704C902B50BDF /* PBXTargetDependency */,
 			);
 			name = "Pods-GQPaymentIOSSDK_Tests";
 			productName = Pods_GQPaymentIOSSDK_Tests;
@@ -739,7 +679,6 @@
 				4AF633B23960BBF278E08C0652E9465B /* CashfreePGCoreSDK */,
 				7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */,
 				32266CC76CA974DC28672C80924B4378 /* CFNetworkSDK */,
-				60A83753E34FBEF1058D609F911A047F /* Easebuzz */,
 				06BCAD08EA1813779A2F65128C08FDA7 /* GQPaymentIOSSDK */,
 				043DB3D012F972FE08D723ED99B61989 /* Pods-GQPaymentIOSSDK_Example */,
 				816D238695314A8FC1CA44EE23B4FE38 /* Pods-GQPaymentIOSSDK_Tests */,
@@ -756,7 +695,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		686C89A274951C7E1A2508A0B345A5C2 /* Resources */ = {
+		E40A5CDBFED3A26439A3D3856B4BAB3A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -766,42 +705,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		3538668A7D096427AA060F7BB140800A /* [CP] Copy XCFrameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Easebuzz/Easebuzz-xcframeworks.sh",
-				"${PODS_ROOT}/Easebuzz/Easebuzz.xcframework",
-			);
-			name = "[CP] Copy XCFrameworks";
-			outputPaths = (
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Easebuzz/Easebuzz.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Easebuzz/Easebuzz-xcframeworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		57E1E3E570653459B9307FEAA476F9D4 /* [CP] Copy XCFrameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/CashfreePGCoreSDK/CashfreePGCoreSDK-xcframeworks.sh",
-				"${PODS_ROOT}/CashfreePGCoreSDK/CashfreePGCoreSDK.xcframework",
-			);
-			name = "[CP] Copy XCFrameworks";
-			outputPaths = (
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/CashfreePGCoreSDK/CashfreePGCoreSDK.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/CashfreePGCoreSDK/CashfreePGCoreSDK-xcframeworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		60808CB21E1149010EC2830CC85C3E1F /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -820,22 +723,22 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/CFNetworkSDK/CFNetworkSDK-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		6CB98940B72D02EE4199A1DA21642C7D /* [CP] Copy XCFrameworks */ = {
+		63CF2CBBE04FF53EF6D24EB95258A4D1 /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/GQPaymentIOSSDK/GQPaymentIOSSDK-xcframeworks.sh",
-				"${PODS_ROOT}/../../GQPaymentIOSSDK.xcframework",
+				"${PODS_ROOT}/Target Support Files/CashfreePGCoreSDK/CashfreePGCoreSDK-xcframeworks.sh",
+				"${PODS_ROOT}/CashfreePGCoreSDK/CashfreePGCoreSDK.xcframework",
 			);
 			name = "[CP] Copy XCFrameworks";
 			outputPaths = (
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/GQPaymentIOSSDK/GQPaymentIOSSDK.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/CashfreePGCoreSDK/CashfreePGCoreSDK.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/GQPaymentIOSSDK/GQPaymentIOSSDK-xcframeworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/CashfreePGCoreSDK/CashfreePGCoreSDK-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		6F0E77122DA18BC6659DF8CEED06A551 /* [CP] Copy XCFrameworks */ = {
@@ -856,24 +759,6 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/CashfreePG/CashfreePG-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		9C60121C66A54CD1D8ADBE877EB1670F /* [CP] Copy XCFrameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/razorpay-pod/razorpay-pod-xcframeworks.sh",
-				"${PODS_ROOT}/razorpay-pod/Pod/Razorpay.xcframework",
-			);
-			name = "[CP] Copy XCFrameworks";
-			outputPaths = (
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/razorpay-pod/Razorpay.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/razorpay-pod/razorpay-pod-xcframeworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		B05114688CDDC2583BFCB022B458BA74 /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -892,7 +777,25 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/CashfreeAnalyticsSDK/CashfreeAnalyticsSDK-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		F35AFE51C39AFCD10A03668926E8F1A1 /* [CP] Copy XCFrameworks */ = {
+		D0E92E86FC65598778842C299CA60648 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/GQPaymentIOSSDK/GQPaymentIOSSDK-xcframeworks.sh",
+				"${PODS_ROOT}/../../GQPaymentIOSSDK.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/GQPaymentIOSSDK/GQPaymentIOSSDK.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/GQPaymentIOSSDK/GQPaymentIOSSDK-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D7BB9566ACF0C1590560A12BA8AF9B17 /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -910,14 +813,32 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/CashfreePGUISDK/CashfreePGUISDK-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
+		FDB5D7663C517C004713449421EED90E /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/razorpay-pod/razorpay-pod-xcframeworks.sh",
+				"${PODS_ROOT}/razorpay-pod/Pod/Razorpay.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/razorpay-pod/Razorpay.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/razorpay-pod/razorpay-pod-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1377AE48A40DAB3934120C8866F030C4 /* Sources */ = {
+		6B03E9AE31053C9E2265CBDB0F17ED93 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				00D7037BEA605CACE8F2A462AAD03FE8 /* Pods-GQPaymentIOSSDK_Example-dummy.m in Sources */,
+				D1A147898F26E7E5FA5DA34E3AE481BF /* Pods-GQPaymentIOSSDK_Example-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -932,108 +853,96 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		01B341F0952486A8CA18FF71BE1BEC93 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CashfreePGCoreSDK;
-			target = 4AF633B23960BBF278E08C0652E9465B /* CashfreePGCoreSDK */;
-			targetProxy = 8FAF06DBF288E666C505B1D76DD4EB11 /* PBXContainerItemProxy */;
-		};
-		0FDC48460892D55FB64BA57B80EDE09F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CashfreePGUISDK;
-			target = 7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */;
-			targetProxy = D057AFBDE7F473646575273C6C81EE9C /* PBXContainerItemProxy */;
-		};
-		1CFDE6C25E392CDA4F92D5FA617952DB /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CashfreeAnalyticsSDK;
-			target = 684F3DFABF8D283354B97A5625178BA8 /* CashfreeAnalyticsSDK */;
-			targetProxy = 8F10E9E079F3ED05F313CF0E98CC1084 /* PBXContainerItemProxy */;
-		};
-		3D125D145C240DB2AEA980FE21717A3B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CashfreePGUISDK;
-			target = 7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */;
-			targetProxy = B781688D13F3CDC015143364B31095FF /* PBXContainerItemProxy */;
-		};
-		3DFF8A8C25FAAA24BA3764533482A705 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CashfreeAnalyticsSDK;
-			target = 684F3DFABF8D283354B97A5625178BA8 /* CashfreeAnalyticsSDK */;
-			targetProxy = 617B5BB77D53AB0D2C23F78037172554 /* PBXContainerItemProxy */;
-		};
-		4C99ABB9307B327A807E34C22D154534 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = CFNetworkSDK;
-			target = 32266CC76CA974DC28672C80924B4378 /* CFNetworkSDK */;
-			targetProxy = 7AAEC40C5AB2F175EB15888183FCAA54 /* PBXContainerItemProxy */;
-		};
-		4E3448200C2BA2F62C6CB7B6BDD9A3D0 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = Easebuzz;
-			target = 60A83753E34FBEF1058D609F911A047F /* Easebuzz */;
-			targetProxy = 7FE6685914F59BCB67CFF1EC3D7447C2 /* PBXContainerItemProxy */;
-		};
-		51C4C685EF65FDF2754799AC574E99AD /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "razorpay-pod";
-			target = 84CA3424E172CD651235AF0783D01D39 /* razorpay-pod */;
-			targetProxy = 9747F4FCFE97D69BE6341317A697A6E9 /* PBXContainerItemProxy */;
-		};
-		56E6E369D8FB7033E33A29C546538406 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "razorpay-pod";
-			target = 84CA3424E172CD651235AF0783D01D39 /* razorpay-pod */;
-			targetProxy = 4C8B069A3AD6D86000BA9C16C7500E5E /* PBXContainerItemProxy */;
-		};
-		8623DF16ABB2294B20BB2C2EDC357DBE /* PBXTargetDependency */ = {
+		104425DB372398AB402D69EE915461E5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = GQPaymentIOSSDK;
 			target = 06BCAD08EA1813779A2F65128C08FDA7 /* GQPaymentIOSSDK */;
-			targetProxy = CDD78C4611F10DA8733677790290349F /* PBXContainerItemProxy */;
+			targetProxy = 83C6A4842DB783671B34F12978DA2795 /* PBXContainerItemProxy */;
 		};
-		9C17FC83705F9000EFD22440157719C8 /* PBXTargetDependency */ = {
+		18E2E297E645196FD9CBA4DD2117A7B6 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = Easebuzz;
-			target = 60A83753E34FBEF1058D609F911A047F /* Easebuzz */;
-			targetProxy = B2E334A65E63E019AF6C4E2C1DE52392 /* PBXContainerItemProxy */;
+			name = CashfreeAnalyticsSDK;
+			target = 684F3DFABF8D283354B97A5625178BA8 /* CashfreeAnalyticsSDK */;
+			targetProxy = 3ED463F7334FA1758C3BAAC06DD642A2 /* PBXContainerItemProxy */;
 		};
-		A279561FA3F489852C7F4128A922DCC9 /* PBXTargetDependency */ = {
+		2608E30BF3172402783E8F7B85C8E2EB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = CashfreePG;
-			target = 49274DFBB344E7C19D408A86745C5224 /* CashfreePG */;
-			targetProxy = B4830B368457EE4C9D9401A4367C86B8 /* PBXContainerItemProxy */;
+			name = CashfreePGUISDK;
+			target = 7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */;
+			targetProxy = A720F0D9B3EAD1D234B19812C24FDBB1 /* PBXContainerItemProxy */;
 		};
-		AC0A9B2D306B7021053F9DFF6F39B294 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "Pods-GQPaymentIOSSDK_Example";
-			target = 043DB3D012F972FE08D723ED99B61989 /* Pods-GQPaymentIOSSDK_Example */;
-			targetProxy = 9FA56426C920008E263BE32CE22021A6 /* PBXContainerItemProxy */;
-		};
-		B5EBA70CBA633B396FB9C3C516BDF751 /* PBXTargetDependency */ = {
+		3660AE905790402D6B6B4D0CFC97AA4A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = CashfreePGCoreSDK;
 			target = 4AF633B23960BBF278E08C0652E9465B /* CashfreePGCoreSDK */;
-			targetProxy = CF9792C4A9CB92321121EE9C95B29AB9 /* PBXContainerItemProxy */;
+			targetProxy = 3FFB3BF0C6F420536DAE605CE9E506BC /* PBXContainerItemProxy */;
 		};
-		DEB84A005DCC9C361C3EB9472DD082C4 /* PBXTargetDependency */ = {
+		4526C7A5751915543C12DEA5F90E1FD5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = CashfreePG;
 			target = 49274DFBB344E7C19D408A86745C5224 /* CashfreePG */;
-			targetProxy = 2920D9B9CFA23E3E8868E7DF7912711B /* PBXContainerItemProxy */;
+			targetProxy = AA85D2021552681B89DCC268D51B746B /* PBXContainerItemProxy */;
 		};
-		E51C848B5E1194C10DF9F95240518A8D /* PBXTargetDependency */ = {
+		4DE26F52B0A0E639561704C902B50BDF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GQPaymentIOSSDK_Example";
+			target = 043DB3D012F972FE08D723ED99B61989 /* Pods-GQPaymentIOSSDK_Example */;
+			targetProxy = 40BB35CDC92BBE7C3620A3DBACF5F551 /* PBXContainerItemProxy */;
+		};
+		6AECC47AED7D5F45BC49DF160E57ACA9 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = CFNetworkSDK;
 			target = 32266CC76CA974DC28672C80924B4378 /* CFNetworkSDK */;
-			targetProxy = F20E2C00EE357F2BF11F61AC06221149 /* PBXContainerItemProxy */;
+			targetProxy = 73F74F018D3A2D94692C12820F672C21 /* PBXContainerItemProxy */;
+		};
+		6E2260C3D67108C92602A08381D6F318 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CashfreePGCoreSDK;
+			target = 4AF633B23960BBF278E08C0652E9465B /* CashfreePGCoreSDK */;
+			targetProxy = 1E2FEDAA9D1FD8812F3FB5BD720BE0FE /* PBXContainerItemProxy */;
+		};
+		7125CCCEB3C018E1928F0E76A7ED58E6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CFNetworkSDK;
+			target = 32266CC76CA974DC28672C80924B4378 /* CFNetworkSDK */;
+			targetProxy = 1FC1032B3F293B80D03425A8951E3CDB /* PBXContainerItemProxy */;
+		};
+		7DC4F7C150CCF5E773DA8CB1D1CE6D6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "razorpay-pod";
+			target = 84CA3424E172CD651235AF0783D01D39 /* razorpay-pod */;
+			targetProxy = F63A7753B008076D84187F877C7A0C73 /* PBXContainerItemProxy */;
+		};
+		8185D63BE0A245E03FCB3FAD28C38FF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CashfreeAnalyticsSDK;
+			target = 684F3DFABF8D283354B97A5625178BA8 /* CashfreeAnalyticsSDK */;
+			targetProxy = B626E027FCC700205864B4E282BECFD3 /* PBXContainerItemProxy */;
+		};
+		A2406FB1297936BD543F5F7E8BFE751E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CashfreePGUISDK;
+			target = 7EA69CDA8EB50641DFFEC1D930A028D6 /* CashfreePGUISDK */;
+			targetProxy = E8BCF2FD3CEA571DF6E5D9A47C3DCF98 /* PBXContainerItemProxy */;
+		};
+		CE640593B71CB98483EDE5AC2D246E35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CashfreePG;
+			target = 49274DFBB344E7C19D408A86745C5224 /* CashfreePG */;
+			targetProxy = 9ECEA91A43F016C212EDB7A6A64FF698 /* PBXContainerItemProxy */;
+		};
+		D162E66D3DA129CE83D648612CB75E89 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "razorpay-pod";
+			target = 84CA3424E172CD651235AF0783D01D39 /* razorpay-pod */;
+			targetProxy = 3131A65EEEEAF6A1A165095237B23461 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		09FF32F005266BF13334D7D0748AC998 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A7FBB2F070181FA6927DDFF4B16E0F38 /* CashfreePG.debug.xcconfig */;
+			baseConfigurationReference = 875D53274149774380C82E405300A24D /* CashfreePG.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1047,9 +956,61 @@
 			};
 			name = Debug;
 		};
-		24CE2319791E47C884E19B1C290BF414 /* Release */ = {
+		0A425D2678582E8A58EC671198363D6F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = FC188022B1FB2C635DA8D0DF590D13C9 /* Easebuzz.release.xcconfig */;
+			baseConfigurationReference = 997129992EBAE2E6018E2FF7BFE476AA /* CashfreePGUISDK.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1711FBD5C6C7E782A887E23B292AAFE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 83BEDB789BD3EF1B1130C0DB0D6C55F0 /* Pods-GQPaymentIOSSDK_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GQPaymentIOSSDK_Example/Pods-GQPaymentIOSSDK_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GQPaymentIOSSDK_Example/Pods-GQPaymentIOSSDK_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		27F64EC249D4021DFF738AC4417E9773 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2B31137109D527BF4A2F9F20AB1A8D9C /* razorpay-pod.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1060,11 +1021,10 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 			};
-			name = Release;
+			name = Debug;
 		};
-		2ACC1C8951ED64146D31A16B62FFEC55 /* Release */ = {
+		2E18A1A4BD4163DF89CE2141CCDD34B8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 13E3F94D1B6EFE3684942B142290C8CD /* GQPaymentIOSSDK.release.xcconfig */;
 			buildSettings = {
@@ -1080,22 +1040,6 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
-		};
-		33BD80C1CDCA183DDC11556F8941F4A5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = E392DE7A759C20E8D4A554A853B631AF /* CashfreePGUISDK.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
 		};
 		3D75B1DF22DE877177944D719B428B69 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1136,40 +1080,7 @@
 		};
 		4C3213763310D634BB5D06F1ECA24EA5 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F0541088E724C55AFB5ADEA543BCD8A0 /* CashfreePG.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		4C823258F80B10360A24025B4ACC7E77 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 76A5F36C2F01E6BDC778E886E19D65F0 /* CashfreePGCoreSDK.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		53D134986503878574AC05F80C4DABAA /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 79732590BEA3E17DB52E2F5EF255B3B3 /* CashfreePGCoreSDK.release.xcconfig */;
+			baseConfigurationReference = EFB7FD71392F1D4CDFB8BBB01B9C35EA /* CashfreePG.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1186,7 +1097,7 @@
 		};
 		5545029176973C7ADF8674A22ABCE785 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8A3A8E91ADC622F0EBE11DF0EC074127 /* CFNetworkSDK.release.xcconfig */;
+			baseConfigurationReference = 96DA31CD68E22CAE040573116F4FC35E /* CFNetworkSDK.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1201,23 +1112,7 @@
 			};
 			name = Release;
 		};
-		5D5F4C5B7FD155114F19A3D880704D1E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = F765A1664D980338A19A6A09E5B665BA /* CashfreeAnalyticsSDK.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		6D98D53C8DF6C1F608B22CA0BE039911 /* Release */ = {
+		57EEDA00A9B91F8C8A20FF1A9A4EA4E9 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 41AD5D84756317C3D2984C90072A60A6 /* Pods-GQPaymentIOSSDK_Example.release.xcconfig */;
 			buildSettings = {
@@ -1254,9 +1149,25 @@
 			};
 			name = Release;
 		};
+		5D5F4C5B7FD155114F19A3D880704D1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 584B3CDE233B7469A31BC450666A173B /* CashfreeAnalyticsSDK.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		7F7074CC1A9A781937FE747CDC97FBEA /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C57E3584278260C6162DEBF63C18268E /* CashfreeAnalyticsSDK.release.xcconfig */;
+			baseConfigurationReference = AA28968DD7691E7727E2775A69883177 /* CashfreeAnalyticsSDK.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1270,38 +1181,6 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
-		};
-		861F53A4095EDC07C9A63DD0892EDD33 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = AED2320AABF051DFC04B03B217C639F0 /* GQPaymentIOSSDK.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		8911A443B774BC75C9F4675B0BC402C2 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 42D6499B9E466C69BD9B74651F64E0AB /* Easebuzz.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
 		};
 		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -1371,7 +1250,7 @@
 		};
 		92231B8EF427B5897732B6E5E90965B5 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D933C53E75AD9BB1C4668803F7A3E42D /* CFNetworkSDK.debug.xcconfig */;
+			baseConfigurationReference = 1A55946E6389A309C885A89D23F042E1 /* CFNetworkSDK.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1447,26 +1326,9 @@
 			};
 			name = Release;
 		};
-		B51111CD08124BFB128627CAEF5AA574 /* Release */ = {
+		CB14377E9B65563C82D1210985D44BEE /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E2ED473B2C1AEFE1221CE746F537F3A6 /* razorpay-pod.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		ED39A3D05AB1EC3F77B1C43E96BE773D /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D0B7F240F8BA83A09CD94D2FDC4D2897 /* CashfreePGUISDK.release.xcconfig */;
+			baseConfigurationReference = 5A31B5E028D7B8DB3F17C44E3CDF963A /* CashfreePGUISDK.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1481,9 +1343,41 @@
 			};
 			name = Release;
 		};
-		F776CEFC9F3D28A80A2D29A3C40D9986 /* Debug */ = {
+		E0CFB3843D484115E65B047F2F3F7B69 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 38656C35B39DE8DBF0A1CD7B1B2D410F /* razorpay-pod.debug.xcconfig */;
+			baseConfigurationReference = AED2320AABF051DFC04B03B217C639F0 /* GQPaymentIOSSDK.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E385D7EA993AA0477B39ACBB29AF3BDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EC54BCB3F122650904D678B66BF563D8 /* CashfreePGCoreSDK.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EC5D310E2E6F00BE9353A1FE2C615B1D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 05A45914A644AEC26BB43DAB0AB00ADA /* razorpay-pod.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1494,8 +1388,26 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
-			name = Debug;
+			name = Release;
+		};
+		F22178AB3B73A3C182B0E93EC1D49F1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 673100E30AB741B7547DA00B36F78E35 /* CashfreePGCoreSDK.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
 		};
 		F795B9F37AEA0ED13517D63D381C29F3 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -1533,42 +1445,6 @@
 			};
 			name = Debug;
 		};
-		F93B1138E17A3FF634808534025FB898 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 83BEDB789BD3EF1B1130C0DB0D6C55F0 /* Pods-GQPaymentIOSSDK_Example.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GQPaymentIOSSDK_Example/Pods-GQPaymentIOSSDK_Example-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GQPaymentIOSSDK_Example/Pods-GQPaymentIOSSDK_Example.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -1581,11 +1457,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		20412BB6ED0F173BF5B07B857BDEA18F /* Build configuration list for PBXAggregateTarget "CashfreePGCoreSDK" */ = {
+		2166C12BE6C86893801134861E560640 /* Build configuration list for PBXAggregateTarget "CashfreePGCoreSDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				4C823258F80B10360A24025B4ACC7E77 /* Debug */,
-				53D134986503878574AC05F80C4DABAA /* Release */,
+				E385D7EA993AA0477B39ACBB29AF3BDD /* Debug */,
+				F22178AB3B73A3C182B0E93EC1D49F1F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1599,29 +1475,29 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5EB7ABE34869A2C7137224F5E5F51321 /* Build configuration list for PBXAggregateTarget "razorpay-pod" */ = {
+		5DBE20D93519B34D27E282A3F8163159 /* Build configuration list for PBXAggregateTarget "CashfreePGUISDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F776CEFC9F3D28A80A2D29A3C40D9986 /* Debug */,
-				B51111CD08124BFB128627CAEF5AA574 /* Release */,
+				0A425D2678582E8A58EC671198363D6F /* Debug */,
+				CB14377E9B65563C82D1210985D44BEE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		67C28C494CFD6C686FD508125477E300 /* Build configuration list for PBXAggregateTarget "Easebuzz" */ = {
+		681DC759F4CE43D225F4B360DC17C4E9 /* Build configuration list for PBXAggregateTarget "razorpay-pod" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8911A443B774BC75C9F4675B0BC402C2 /* Debug */,
-				24CE2319791E47C884E19B1C290BF414 /* Release */,
+				27F64EC249D4021DFF738AC4417E9773 /* Debug */,
+				EC5D310E2E6F00BE9353A1FE2C615B1D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6EC801B544C50C428B229DA0DB5A0061 /* Build configuration list for PBXAggregateTarget "CashfreePGUISDK" */ = {
+		9AED8B4A40C7AF07FA01F0B6DA7CCE72 /* Build configuration list for PBXAggregateTarget "GQPaymentIOSSDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				33BD80C1CDCA183DDC11556F8941F4A5 /* Debug */,
-				ED39A3D05AB1EC3F77B1C43E96BE773D /* Release */,
+				E0CFB3843D484115E65B047F2F3F7B69 /* Debug */,
+				2E18A1A4BD4163DF89CE2141CCDD34B8 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1631,15 +1507,6 @@
 			buildConfigurations = (
 				5D5F4C5B7FD155114F19A3D880704D1E /* Debug */,
 				7F7074CC1A9A781937FE747CDC97FBEA /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BEAAA55659A4FC31B1276193D476A49F /* Build configuration list for PBXNativeTarget "Pods-GQPaymentIOSSDK_Example" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				F93B1138E17A3FF634808534025FB898 /* Debug */,
-				6D98D53C8DF6C1F608B22CA0BE039911 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1662,11 +1529,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FB0BBAF2304DE4B6CC0ABE99B4D62845 /* Build configuration list for PBXAggregateTarget "GQPaymentIOSSDK" */ = {
+		E7CD35A30A02447FAA00570AF3B2628A /* Build configuration list for PBXNativeTarget "Pods-GQPaymentIOSSDK_Example" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				861F53A4095EDC07C9A63DD0892EDD33 /* Debug */,
-				2ACC1C8951ED64146D31A16B62FFEC55 /* Release */,
+				1711FBD5C6C7E782A887E23B292AAFE9 /* Debug */,
+				57EEDA00A9B91F8C8A20FF1A9A4EA4E9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
