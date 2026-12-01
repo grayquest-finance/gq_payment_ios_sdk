@@ -8,7 +8,7 @@ PODS:
   - CashfreePGUISDK (2.2.4):
     - CashfreePGCoreSDK (= 2.2.4)
   - CFNetworkSDK (2.2.0)
-  - GQPaymentIOSSDK (1.1.0):
+  - GQPaymentIOSSDK (2.0.0):
     - CashfreePG (~> 2.2.0)
     - razorpay-pod (~> 1.3.13)
   - razorpay-pod (1.3.14)
@@ -37,7 +37,7 @@ SPEC CHECKSUMS:
   CashfreePGCoreSDK: 133e1ba5aeb8a89bf2188eb3312c88fcad084c75
   CashfreePGUISDK: 5e943fcca20c45b66c9837bbb87ebbfb75c013a5
   CFNetworkSDK: 4e431b55f607544f5ca45bc1a36a13e602f51841
-  GQPaymentIOSSDK: e479e988520a9796eff531ca93030840e0792689
+  GQPaymentIOSSDK: b8a15e35c56154083fa0ba7be46bc8ababd0dae9
   razorpay-pod: ffee2198928e2a5ed2556863af4db6b79722cea3
 
 PODFILE CHECKSUM: 7eb081360ad238f3298816f982f2a77833406c5d

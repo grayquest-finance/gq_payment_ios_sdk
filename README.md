@@ -19,7 +19,7 @@ GQPaymentIOSSDK is available through [CocoaPods](https://cocoapods.org). To inst
 it, simply add the following line to your Podfile:
 
 ```ruby
-pod 'GQPaymentIOSSDK', '~> 1.0.1'
+pod 'GQPaymentIOSSDK', '~> 2.0'
 ```
 
 
